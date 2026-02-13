@@ -1,0 +1,8 @@
+{
+  "name": "Sandeep Tours",
+  "description": "A premium travel agency website featuring curated tour packages, destination guides, and an AI-powered travel assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
