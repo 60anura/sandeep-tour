@@ -129,7 +129,7 @@ const Home: React.FC = () => {
   const fleet: Vehicle[] = [
     {
       name: "Luxury Car",
-      image: "/img/Toyota_Prius_Car.png",
+      image: "img/Toyota_Prius_Car.png",
 	  images: [
         "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=1200",
         "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&q=80&w=1200",
@@ -145,10 +145,10 @@ const Home: React.FC = () => {
       name: "Premium Minivan",
       image: "img/Toyota_Hi_Roof_Van.png",
 	  images: [
-        "/img/Toyota_Hi_Roof_Van 1.png",
-        "/img/Toyota_Hi_Roof_Van 2.png",
-        "/img/Toyota_Hi_Roof_Van 3.png",
-		"/img/Toyota_Hi_Roof_Van 4.png"
+        "img/Toyota_Hi_Roof_Van 1.png",
+        "img/Toyota_Hi_Roof_Van 2.png",
+        "img/Toyota_Hi_Roof_Van 3.png",
+		"img/Toyota_Hi_Roof_Van 4.png"
       ],
       pax: "4-6 Passengers",
       features: ["Spacious", "Dual A/C"],
@@ -158,7 +158,7 @@ const Home: React.FC = () => {
     },
     {
       name: "Comfort Minibus",
-      image: "/img/Toyota_Coaster_Bus.png",
+      image: "img/Toyota_Coaster_Bus.png",
 	  images: [
         "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=1200",
         "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&q=80&w=1200",
@@ -176,37 +176,37 @@ const Home: React.FC = () => {
     {
 	  title: "Spiritual Heritage",
       location: "Kandy Temple",
-      image: "/img/Temple_of_Tooth_Relic_Kandy.png",
+      image: "img/Temple_of_Tooth_Relic_Kandy.png",
       size: "medium"      
     },
     {
       title: "Ancient Ruins",
       location: "Sigiriya Rock",
-      image: "/img/Sigiriya_Rock.png",
+      image: "img/Sigiriya_Rock.png",
       size: "small"
     },
     {
       title: "Tea Country",
       location: "Nuwara Eliya",
-      image: "/img/Hill_Country_Sri_Lanka.png",
+      image: "img/Hill_Country_Sri_Lanka.png",
       size: "small"
     },
     {
       title: "Coastal Bliss",
       location: "Galle Beach",
-      image: "/img/Gall_Lighthouse.png",
+      image: "img/Gall_Lighthouse.png",
       size: "small"
     },
     {
       title: "Wildlife Encounters",
       location: "Udawalawe National Park",
-      image: "/img/Udawalawe_Elephant_Safari.png",
+      image: "img/Udawalawe_Elephant_Safari.png",
       size: "medium" 
     },
 	{
       title: "Nature Lover",
       location: "Ahungalla Beach",
-      image: "/img/Turtle_Conservation.png",
+      image: "img/Turtle_Conservation.png",
       size: "small"
     }
   ];
@@ -217,7 +217,7 @@ const Home: React.FC = () => {
       <section className="relative h-screen min-h-[800px] flex items-center justify-center">
         <div className="absolute inset-0">
           <img
-            src="/img/Home.png"
+            src="img/Home.png"
             alt="Hero background"
             loading="eager"
             className="w-full h-full object-cover"
@@ -347,8 +347,8 @@ const Home: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
             <div className="relative">
               <div className="relative z-10 grid grid-cols-2 gap-4">
-                <img src="/img/travelling.png" alt="Travel" loading="lazy" className="w-full h-80 object-cover rounded-3xl shadow-xl" />
-                <img src="/img/walking.png" alt="Travel" loading="lazy" className="w-full h-80 object-cover rounded-3xl shadow-xl mt-12" />
+                <img src="img/travelling.png" alt="Travel" loading="lazy" className="w-full h-80 object-cover rounded-3xl shadow-xl" />
+                <img src="img/walking.png" alt="Travel" loading="lazy" className="w-full h-80 object-cover rounded-3xl shadow-xl mt-12" />
               </div>
               <div className="absolute -top-10 -left-10 w-40 h-40 bg-blue-100 rounded-full blur-3xl opacity-50"></div>
               <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-cyan-100 rounded-full blur-3xl opacity-50"></div>
@@ -770,7 +770,7 @@ const Home: React.FC = () => {
           <div className="bg-slate-900 rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden group">
             <div className="absolute inset-0 bg-blue-600/10 transition-opacity duration-700 group-hover:opacity-100"></div>
             <div className="absolute top-0 left-0 w-full h-full opacity-20 pointer-events-none grayscale">
-              <img src="/img/Negambo_Beach.png" loading="lazy" className="w-full h-full object-cover" alt="" />
+              <img src="img/Negambo_Beach.png" loading="lazy" className="w-full h-full object-cover" alt="" />
             </div>
             <div className="relative z-10">
               <h2 className="text-4xl md:text-7xl font-black text-white mb-8 leading-tight font-playfair">
